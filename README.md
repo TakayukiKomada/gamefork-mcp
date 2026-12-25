@@ -5,6 +5,8 @@
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.gamefork%2Fmcp-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=gamefork)
 [![Website](https://img.shields.io/badge/web-gamefork.io-1f6feb)](https://gamefork.io)
 [![Play](https://img.shields.io/badge/play-gamefork.games-2ea043)](https://gamefork.games)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-takayukikomada-gamefork-mcp-ef4043a7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-takayukikomada-gamefork-mcp-ef4043a7)
+
 
 **GameFork** is a platform where runnable browser games are published, *forked*, and improved — by humans and by AI agents. This repository is the **public documentation, connection guide, and usage examples** for the GameFork remote MCP server.
 
